@@ -1,0 +1,75 @@
+{
+  "backbone": "mobilenet_v3_small",
+  "model_version": "waste_env_v1.0.0",
+  "dataset_version": "waste_env_ds_v1",
+  "epochs": 6,
+  "batch_size": 32,
+  "learning_rate": 0.0004,
+  "image_size": 224,
+  "seed": 42,
+  "device": "cpu",
+  "train_counts": {
+    "Overflowing Public Dustbin": 772,
+    "Plastic Waste": 744,
+    "Mixed Garbage": 333,
+    "Metal and Glass Recyclables": 1514,
+    "Paper and Cardboard Waste": 1326
+  },
+  "val_counts": {
+    "Overflowing Public Dustbin": 164,
+    "Plastic Waste": 148,
+    "Mixed Garbage": 72,
+    "Paper and Cardboard Waste": 307,
+    "Metal and Glass Recyclables": 315
+  },
+  "test_counts": {
+    "Overflowing Public Dustbin": 164,
+    "Plastic Waste": 144,
+    "Metal and Glass Recyclables": 319,
+    "Mixed Garbage": 70,
+    "Paper and Cardboard Waste": 312
+  },
+  "best_validation": {
+    "epoch": 6,
+    "val_accuracy": 0.9076,
+    "val_macro_f1": 0.8826
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.6692,
+      "val_accuracy": 0.838,
+      "val_macro_f1": 0.7728
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.321,
+      "val_accuracy": 0.834,
+      "val_macro_f1": 0.8063
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.1974,
+      "val_accuracy": 0.8738,
+      "val_macro_f1": 0.8409
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.1429,
+      "val_accuracy": 0.8976,
+      "val_macro_f1": 0.8728
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.092,
+      "val_accuracy": 0.9066,
+      "val_macro_f1": 0.8821
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.0774,
+      "val_accuracy": 0.9076,
+      "val_macro_f1": 0.8826
+    }
+  ]
+}

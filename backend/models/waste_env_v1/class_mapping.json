@@ -1,0 +1,16 @@
+{
+  "index_to_label": {
+    "0": "Overflowing Public Dustbin",
+    "1": "Plastic Waste",
+    "2": "Paper and Cardboard Waste",
+    "3": "Metal and Glass Recyclables",
+    "4": "Mixed Garbage"
+  },
+  "label_to_index": {
+    "Overflowing Public Dustbin": 0,
+    "Plastic Waste": 1,
+    "Paper and Cardboard Waste": 2,
+    "Metal and Glass Recyclables": 3,
+    "Mixed Garbage": 4
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "model_version": "waste_env_v1.0.0",
+  "dataset_version": "waste_env_ds_v1",
+  "test_total": 1009,
+  "test_accuracy": 0.9217,
+  "test_macro_f1": 0.8926,
+  "classification_report": {
+    "Overflowing Public Dustbin": {
+      "precision": 0.9567901234567902,
+      "recall": 0.9451219512195121,
+      "f1-score": 0.950920245398773,
+      "support": 164.0
+    },
+    "Plastic Waste": {
+      "precision": 0.9136690647482014,
+      "recall": 0.8819444444444444,
+      "f1-score": 0.8975265017667845,
+      "support": 144.0
+    },
+    "Paper and Cardboard Waste": {
+      "precision": 0.9641693811074918,
+      "recall": 0.9487179487179487,
+      "f1-score": 0.9563812600969306,
+      "support": 312.0
+    },
+    "Metal and Glass Recyclables": {
+      "precision": 0.9226006191950464,
+      "recall": 0.9341692789968652,
+      "f1-score": 0.9283489096573209,
+      "support": 319.0
+    },
+    "Mixed Garbage": {
+      "precision": 0.6923076923076923,
+      "recall": 0.7714285714285715,
+      "f1-score": 0.7297297297297297,
+      "support": 70.0
+    },
+    "accuracy": 0.9217046580773043,
+    "macro avg": {
+      "precision": 0.8899073761630444,
+      "recall": 0.8962764389614684,
+      "f1-score": 0.8925813293299077,
+      "support": 1009.0
+    },
+    "weighted avg": {
+      "precision": 0.9237600678502976,
+      "recall": 0.9217046580773043,
+      "f1-score": 0.9225075053635526,
+      "support": 1009.0
+    }
+  },
+  "fpr_fnr": {
+    "Overflowing Public Dustbin": {
+      "fpr": 0.0083,
+      "fnr": 0.0549
+    },
+    "Plastic Waste": {
+      "fpr": 0.0139,
+      "fnr": 0.1181
+    },
+    "Paper and Cardboard Waste": {
+      "fpr": 0.0158,
+      "fnr": 0.0513
+    },
+    "Metal and Glass Recyclables": {
+      "fpr": 0.0362,
+      "fnr": 0.0658
+    },
+    "Mixed Garbage": {
+      "fpr": 0.0256,
+      "fnr": 0.2286
+    }
+  },
+  "confusion_matrix_labels": [
+    "Overflowing Public Dustbin",
+    "Plastic Waste",
+    "Paper and Cardboard Waste",
+    "Metal and Glass Recyclables",
+    "Mixed Garbage"
+  ],
+  "confusion_matrix": [
+    [
+      155,
+      0,
+      2,
+      3,
+      4
+    ],
+    [
+      0,
+      127,
+      0,
+      13,
+      4
+    ],
+    [
+      1,
+      4,
+      296,
+      4,
+      7
+    ],
+    [
+      2,
+      6,
+      4,
+      298,
+      9
+    ],
+    [
+      4,
+      2,
+      5,
+      5,
+      54
+    ]
+  ],
+  "confidence_threshold": 0.45,
+  "low_confidence_count": 9,
+  "experimental_zero_shot_categories": [
+    "Dead animal / suspected animal carcass (CLIP + COCO, requires human verification)",
+    "Chemical spill / oil spill / medical waste / visible smoke or vapor (CLIP zero-shot, requires urgent verification)",
+    "Private indoor vs public location classification (COCO indoor-furniture + CLIP, requires human verification when uncertain)"
+  ]
+}

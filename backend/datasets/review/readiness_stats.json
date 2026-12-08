@@ -1,0 +1,50 @@
+{
+  "halffull_count": 33,
+  "class_counts": {
+    "Not_Full": 22,
+    "Full_Overflowing": 1993
+  },
+  "source_breakdown": {
+    "Not_Full | akirsch1/waste-bin-dataset": 22,
+    "Full_Overflowing | akirsch1/waste-bin-dataset": 19,
+    "Full_Overflowing | Akhila-9849/Garbage_Bin_overflow_images": 1974
+  },
+  "unique_groups_dhash_le6": {
+    "Not_Full": 22,
+    "Almost_Full": 0,
+    "Full_Overflowing": 1777,
+    "Unable_to_Assess": 0
+  },
+  "unique_groups_dhash_le4": {
+    "Not_Full": 22,
+    "Almost_Full": 0,
+    "Full_Overflowing": 1847,
+    "Unable_to_Assess": 0
+  },
+  "resolution_by_source": {
+    "akirsch1/waste-bin-dataset": {
+      "count": 41,
+      "width_min_max": [
+        720,
+        720
+      ],
+      "height_min_max": [
+        720,
+        720
+      ],
+      "mean_brightness_avg": 111.4
+    },
+    "Akhila-9849/Garbage_Bin_overflow_images": {
+      "count": 1974,
+      "width_min_max": [
+        640,
+        640
+      ],
+      "height_min_max": [
+        640,
+        640
+      ],
+      "mean_brightness_avg": 117.0
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "sources": {
+    "akirsch1/waste-bin-dataset": {
+      "download_status": "downloaded",
+      "license": "CC-BY-SA-4.0 (requires attribution & ShareAlike for derivatives)",
+      "inspected": 1620,
+      "copied_by_class": {
+        "Not_Full": 22,
+        "Full_Overflowing": 19
+      },
+      "corrupt": 0,
+      "corrupt_samples": [],
+      "duplicates_exact": 0,
+      "skipped": {
+        "real_halffull_uncertain_mapping": 33,
+        "simulated_unity_images_excluded": 1546
+      },
+      "uncertain_mappings": [
+        "real/halffull (33 images) skipped: 'Half-full' (~50% full) does not reliably match 'Almost_Full' (waste close to the top) or 'Not_Full' without visual re-labeling."
+      ]
+    },
+    "Akhila-9849/Garbage_Bin_overflow_images": {
+      "download_status": "downloaded",
+      "license": "CC-BY-4.0",
+      "inspected": 1974,
+      "copied_by_class": {
+        "Full_Overflowing": 1974
+      },
+      "corrupt": 0,
+      "corrupt_samples": [],
+      "duplicates_exact": 0,
+      "skipped": {},
+      "uncertain_mappings": []
+    },
+    "UniqueData/outdoor_garbage": {
+      "download_status": "downloaded",
+      "license": "CC-BY-ND-4.0 (NoDerivatives; 100-image sample preview for commercial dataset)",
+      "inspected": 100,
+      "copied_by_class": {},
+      "corrupt": 0,
+      "corrupt_samples": [],
+      "duplicates_exact": 0,
+      "skipped": {
+        "excluded_cc_by_nd_license_and_ambiguous_tags": 100
+      },
+      "uncertain_mappings": [
+        "All 100 sample images excluded from raw/ training folders: (1) CC-BY-ND-4.0 prohibits distributing derivative works (such as trained models); (2) 'is_empty' explicitly includes both empty and half-full bins; (3) 'is_scattered' represents waste outside the bin."
+      ]
+    }
+  },
+  "totals_copied": {
+    "Not_Full": 22,
+    "Almost_Full": 0,
+    "Full_Overflowing": 1993,
+    "Unable_to_Assess": 0
+  },
+  "copied_near_duplicate_dhash_le4": 137
+}

@@ -1,0 +1,53 @@
+{
+  "dataset_version": "waste_env_ds_v1",
+  "classes": [
+    "Overflowing Public Dustbin",
+    "Plastic Waste",
+    "Paper and Cardboard Waste",
+    "Metal and Glass Recyclables",
+    "Mixed Garbage"
+  ],
+  "total_images": 6704,
+  "total_unique_groups": 4229,
+  "source_counts": {
+    "garythung/trashnet": 2524,
+    "dmedhi/garbage-image-classification-detection": 3080,
+    "Akhila-9849/Garbage_Bin_overflow_images": 1092,
+    "akirsch1/waste-bin-dataset": 8
+  },
+  "license_counts": {
+    "MIT": 2524,
+    "CC-BY-4.0": 4172,
+    "CC-BY-SA-4.0": 8
+  },
+  "class_counts": {
+    "Paper and Cardboard Waste": 1945,
+    "Metal and Glass Recyclables": 2148,
+    "Plastic Waste": 1036,
+    "Mixed Garbage": 475,
+    "Overflowing Public Dustbin": 1100
+  },
+  "split_counts": {
+    "train": {
+      "Overflowing Public Dustbin": 772,
+      "Plastic Waste": 744,
+      "Mixed Garbage": 333,
+      "Metal and Glass Recyclables": 1514,
+      "Paper and Cardboard Waste": 1326
+    },
+    "val": {
+      "Overflowing Public Dustbin": 164,
+      "Plastic Waste": 148,
+      "Mixed Garbage": 72,
+      "Paper and Cardboard Waste": 307,
+      "Metal and Glass Recyclables": 315
+    },
+    "test": {
+      "Overflowing Public Dustbin": 164,
+      "Plastic Waste": 144,
+      "Metal and Glass Recyclables": 319,
+      "Mixed Garbage": 70,
+      "Paper and Cardboard Waste": 312
+    }
+  }
+}

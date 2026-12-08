@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+instance/
+*.db
+*.sqlite
+*.sqlite3
+.pytest_cache/
+
+# Environment variables
+.env
+backend/.env
+frontend/.env
+
+# Uploads (runtime prototype storage)
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+*.local
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ML datasets & checkpoints
+backend/datasets/prepared/
+*.pt
+backend/datasets/sources/
+backend/datasets/raw/*/*.jpg
+backend/datasets/raw/*/*.jpeg
+backend/datasets/raw/*/*.png
+backend/datasets/raw/*/*.webp
